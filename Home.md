@@ -33,21 +33,6 @@ We've built a **beautiful, searchable documentation site** with:
 - **[API Reference](https://jamubc.github.io/gemini-mcp-tool/api/tools)** - Complete tool documentation
 - **[Contributing](https://jamubc.github.io/gemini-mcp-tool/contributing/quick-start)** - 3-command workflow
 
-## Why a Separate Documentation Site?
-
-- 🎨 **Better Experience** - Professional design with syntax highlighting
-- 🔍 **Searchable** - Find what you need instantly  
-- 📊 **Organized** - Clear navigation and structure
-- 🚀 **Fast** - Optimized performance with VitePress
-- 📱 **Responsive** - Works perfectly on all devices
-
-## Quick Install
-
-```bash
-# One-line install
-npx -y gemini-mcp-tool
-```
-
 ## Project Links
 
 - [GitHub Repository](https://github.com/jamubc/gemini-mcp-tool)
