@@ -2,16 +2,11 @@
 
 # 🚀 Gemini MCP Tool Documentation
 
-### The bridge between Gemini and Claude Desktop
+### The bridge between Gemini CLI and MCP clients (Like Claude Code)
 
 ---
 
-## 📚 Full Documentation Available
-
-We've built a **beautiful, searchable documentation site** with:
-
-✨ **Modern Design** • 🔍 **Instant Search** • 📱 **Mobile Friendly** • 🌙 **Dark Mode**
-
+## 📚 Documentation Available
 <br>
 
 <h2>
